@@ -2,7 +2,9 @@
 # [📁](https://github.com/Tasye24/tasye-languages-tools/tree/6652d1e9239a0659bf86a96e182456f60dcad8b5/examples) Examples
 
 
-## 1. [first.js](https://github.com/Tasye24/tasye-languages-tools/blob/6652d1e9239a0659bf86a96e182456f60dcad8b5/examples/first.js)
+
+Deprecated work only for (<= v.0.1-0)
+1. ~~[first.js](https://github.com/Tasye24/tasye-languages-tools/blob/6652d1e9239a0659bf86a96e182456f60dcad8b5/examples/first.js)~~
 ```js
 import "../short-long.js"
 
@@ -22,7 +24,7 @@ full_text = take_long_or_short(pretext, names[1])
 // > full_text = "Le vélo d'Andrea"
 ```
 ---
-## 2. [second.js](https://github.com/Tasye24/tasye-languages-tools/blob/6652d1e9239a0659bf86a96e182456f60dcad8b5/examples/second.js)
+2. ~~[second.js](https://github.com/Tasye24/tasye-languages-tools/blob/6652d1e9239a0659bf86a96e182456f60dcad8b5/examples/second.js)~~
 ```js
 import "../short-long.js"
 
